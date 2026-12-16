@@ -1,11 +1,9 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hune-browser/hune/main/.github/assets/banner-night.webp">
-    <img src="https://raw.githubusercontent.com/hune-browser/hune/main/.github/assets/banner-day.webp" alt="Hune: the wordmark behind a desert dune at dusk">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hune-browser/hune/main/gecko/hune/branding/wordmark-sand.svg">
+    <img src="https://raw.githubusercontent.com/hune-browser/hune/main/gecko/hune/branding/wordmark-ink.svg" alt="Hune" width="320">
   </picture>
 </p>
-
-<h1 align="center">Hune</h1>
 
 <p align="center"><em>Hune (/yn/), the top of the mast.</em></p>
 
