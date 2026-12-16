@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-night.svg">
-    <img src="assets/banner-day.svg" alt="Hune, a calm private desktop browser">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hune-browser/hune/main/.github/assets/banner-night.webp">
+    <img src="https://raw.githubusercontent.com/hune-browser/hune/main/.github/assets/banner-day.webp" alt="Hune: the wordmark behind a desert dune at dusk">
   </picture>
 </p>
 
