@@ -21,12 +21,6 @@
   <a href="https://github.com/hune-browser/hune/releases/latest"><img src="https://raw.githubusercontent.com/hune-browser/.github/main/assets/icons/release.svg" width="16" height="16" alt=""> Releases</a>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hune-browser/hune/main/docs/media/window-night.webp">
-    <img src="https://raw.githubusercontent.com/hune-browser/hune/main/docs/media/window-day.webp" alt="The Hune window, day and night" width="720">
-  </picture>
-</p>
 
 Hune is an open-source desktop browser built on Gecko for Windows: vertical tabs, spaces with their own colours, folders, compact mode, day and night themes, tracking blocked by default. No telemetry, no account.
 
