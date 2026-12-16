@@ -8,17 +8,17 @@
 <p align="center"><em>Hune (/yn/), the top of the mast.</em></p>
 
 <p align="center">
-  <a href="https://hunebrowser.app/download"><img src="https://raw.githubusercontent.com/hune-browser/.github/main/assets/icons/download.svg" width="16" height="16" alt=""> <strong>Download</strong></a>
+  <a href="https://hunebrowser.app/download"><img src="https://raw.githubusercontent.com/hune-browser/.github/main/assets/icons/download.svg" height="16" align="middle" alt=""> <strong>Download</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://hunebrowser.app"><img src="https://raw.githubusercontent.com/hune-browser/.github/main/assets/icons/website.svg" width="16" height="16" alt=""> Website</a>
+  <a href="https://hunebrowser.app"><img src="https://raw.githubusercontent.com/hune-browser/.github/main/assets/icons/website.svg" height="16" align="middle" alt=""> Website</a>
   &nbsp;·&nbsp;
-  <a href="https://hunebrowser.app/docs"><img src="https://raw.githubusercontent.com/hune-browser/.github/main/assets/icons/docs.svg" width="16" height="16" alt=""> Docs</a>
+  <a href="https://hunebrowser.app/docs"><img src="https://raw.githubusercontent.com/hune-browser/.github/main/assets/icons/docs.svg" height="16" align="middle" alt=""> Docs</a>
   &nbsp;·&nbsp;
-  <a href="https://hunebrowser.app/compare"><img src="https://raw.githubusercontent.com/hune-browser/.github/main/assets/icons/compare.svg" width="16" height="16" alt=""> Compare</a>
+  <a href="https://hunebrowser.app/compare"><img src="https://raw.githubusercontent.com/hune-browser/.github/main/assets/icons/compare.svg" height="16" align="middle" alt=""> Compare</a>
   &nbsp;·&nbsp;
-  <a href="https://hunebrowser.app/blog"><img src="https://raw.githubusercontent.com/hune-browser/.github/main/assets/icons/blog.svg" width="16" height="16" alt=""> Blog</a>
+  <a href="https://hunebrowser.app/blog"><img src="https://raw.githubusercontent.com/hune-browser/.github/main/assets/icons/blog.svg" height="16" align="middle" alt=""> Blog</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/hune-browser/hune/releases/latest"><img src="https://raw.githubusercontent.com/hune-browser/.github/main/assets/icons/release.svg" width="16" height="16" alt=""> Releases</a>
+  <a href="https://github.com/hune-browser/hune/releases/latest"><img src="https://raw.githubusercontent.com/hune-browser/.github/main/assets/icons/release.svg" height="16" align="middle" alt=""> Releases</a>
 </p>
 
 
